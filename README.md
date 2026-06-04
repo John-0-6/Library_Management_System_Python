@@ -68,5 +68,5 @@ This system allows managing books, borrowing and returning books, and saving/loa
 
 ### Clone the repository
 ```bash
-  git clone https://github.com/your-username/library-management-system.git
+  git clone https://github.com/John-0-6/Library-Management-System-Python.git
   cd library-management-system
